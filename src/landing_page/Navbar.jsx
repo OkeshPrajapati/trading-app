@@ -7,7 +7,7 @@ const Navbar = () => {
       class="navbar navbar-expand-lg border-bottom"
       style={{ backgroundColor: "#FFF" }}
     >
-      <div class="container-fluid p-2">
+      <div class="container-fluid p-3">
         <Link class="navbar-brand" to="/">
           <img
             src="media/images/logo.svg"
