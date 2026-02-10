@@ -1,14 +1,14 @@
-import React from 'react'
-import Hero from './Hero'
-import Team from './Team'
+import React from "react";
+import Hero from "./Hero";
+import Team from "./Team";
 
 const AboutPage = () => {
   return (
-   <>
-   <Hero/>
-   <Team/>
-   </>
-  )
-}
+    <main>
+      <Hero />
+      <Team />
+    </main>
+  );
+};
 
-export default AboutPage
+export default AboutPage;

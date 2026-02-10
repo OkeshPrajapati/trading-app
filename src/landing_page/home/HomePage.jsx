@@ -18,7 +18,7 @@ const HomePage = () => {
     <Pricing/>
     <Education/>
     <OpenAccount/>
-    <Footer/>
+    {/* <Footer/> */}
 
     </>
   )

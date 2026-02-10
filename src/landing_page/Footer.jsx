@@ -2,77 +2,68 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <footer style={{ backgroundColor: "rgb(250, 250, 250)" }}>
-      <div className="container-fluid border-top p-3 mt-5">
-        <div className="row mt-5">
-          <div className="col">
-            <img src="media/images/logo.svg" style={{ width: "50%" }} />
-            <p>
-              &copy; 2010 - 2024, Not Zerodha Broking Ltd. All rights reserved.
+    <footer className="bg-light">
+      <div className="container-fluid border-top px-3 px-md-5 py-4 mt-5">
+        
+        {/* TOP LINKS */}
+        <div className="row">
+          
+          {/* LOGO + COPYRIGHT */}
+          <div className="col-12 col-md-3 mb-4">
+            <img
+              src="media/images/logo.svg"
+              alt="Logo"
+              className="img-fluid mb-3"
+              style={{ maxWidth: "150px" }}
+            />
+            <p className="text-muted small">
+              &copy; 2010 – 2024, Not Zerodha Broking Ltd.  
+              All rights reserved.
             </p>
           </div>
-          <div className="col">
-            <p>Company</p>
-            <a href="">About</a>
-            <br />
-            <a href="">Products</a>
-            <br />
-            <a href="">Pricing</a>
-            <br />
-            <a href="">Referral programme</a>
-            <br />
-            <a href="">Careers</a>
-            <br />
-            <a href="">Zerodha.tech</a>
-            <br />
-            <a href="">Press & media</a>
-            <br />
-            <a href="">Zerodha cares (CSR)</a>
-            <br />
+
+          {/* COMPANY */}
+          <div className="col-6 col-md-3 mb-4">
+            <p className="fw-semibold">Company</p>
+            <a href="#" className="d-block text-decoration-none mb-1">About</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Products</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Pricing</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Referral programme</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Careers</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Zerodha.tech</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Press & media</a>
+            <a href="#" className="d-block text-decoration-none">Zerodha cares (CSR)</a>
           </div>
-          <div className="col">
-            <p>Support</p>
-            <a href="">Contact</a>
-            <br />
-            <a href="">Support portal</a>
-            <br />
-            <a href="">Z-Connect blog</a>
-            <br />
-            <a href="">List of charges</a>
-            <br />
-            <a href="">Downloads & resources</a>
-            <br />
+
+          {/* SUPPORT */}
+          <div className="col-6 col-md-3 mb-4">
+            <p className="fw-semibold">Support</p>
+            <a href="#" className="d-block text-decoration-none mb-1">Contact</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Support portal</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Z-Connect blog</a>
+            <a href="#" className="d-block text-decoration-none mb-1">List of charges</a>
+            <a href="#" className="d-block text-decoration-none">Downloads & resources</a>
           </div>
-          <div className="col">
-            <p>Account</p>
-            <a href="">Open an account</a>
-            <br />
-            <a href="">Fund transfer</a>
-            <br />
-            <a href="">60 day challenge</a>
-            <br />
+
+          {/* ACCOUNT */}
+          <div className="col-12 col-md-3 mb-4">
+            <p className="fw-semibold">Account</p>
+            <a href="#" className="d-block text-decoration-none mb-1">Open an account</a>
+            <a href="#" className="d-block text-decoration-none mb-1">Fund transfer</a>
+            <a href="#" className="d-block text-decoration-none">60 day challenge</a>
           </div>
         </div>
-        <div className="mt-5 text-muted" style={{ fontSize: "14px" }}>
+
+        {/* LEGAL TEXT */}
+        <div className="mt-4 text-muted small">
           <p>
-            Zerodha Broking Ltd.: Member of NSE &​ BSE – SEBI Registration no.:
+            Zerodha Broking Ltd.: Member of NSE & BSE – SEBI Registration no.:
             INZ000031633 CDSL: Depository services through Zerodha Securities
             Pvt. Ltd. – SEBI Registration no.: IN-DP-100-2015 Commodity Trading
             through Zerodha Commodities Pvt. Ltd. MCX: 46025 – SEBI Registration
             no.: INZ000038238 Registered Address: Zerodha Broking Ltd.,
             #153/154, 4th Cross, Dollars Colony, Opp. Clarence Public School,
-            J.P Nagar 4th Phase, Bengaluru - 560078, Karnataka, India. For any
-            complaints pertaining to securities broking please write to
-            complaints@zerodha.com, for DP related to dp@zerodha.com. Please
-            ensure you carefully read the Risk Disclosure Document as prescribed
-            by SEBI | ICF
-          </p>
-
-          <p>
-            Procedure to file a complaint on SEBI SCORES: Register on SCORES
-            portal. Mandatory details for filing complaints on SCORES: Name,
-            PAN, Address, Mobile Number, E-mail ID. Benefits: Effective
-            Communication, Speedy redressal of the grievances
+            J.P Nagar 4th Phase, Bengaluru - 560078.
           </p>
 
           <p>
@@ -81,22 +72,8 @@ const Footer = () => {
           </p>
 
           <p>
-            "Prevent unauthorised transactions in your account. Update your
-            mobile numbers/email IDs with your stock brokers. Receive
-            information of your transactions directly from Exchange on your
-            mobile/email at the end of the day. Issued in the interest of
-            investors. KYC is one time exercise while dealing in securities
-            markets - once KYC is done through a SEBI registered intermediary
-            (broker, DP, Mutual Fund etc.), you need not undergo the same
-            process again when you approach another intermediary." Dear
-            Investor, if you are subscribing to an IPO, there is no need to
-            issue a cheque. Please write the Bank account number and sign the
-            IPO application form to authorize your bank to make payment in case
-            of allotment. In case of non allotment the funds will remain in your
-            bank account. As a business we don't give stock tips, and have not
-            authorized anyone to trade on behalf of others. If you find anyone
-            claiming to be part of Zerodha and offering such services, please
-            create a ticket here.
+            Prevent unauthorised transactions in your account. Update your
+            mobile numbers/email IDs with your stock brokers.
           </p>
         </div>
       </div>
